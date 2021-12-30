@@ -26,4 +26,4 @@ Each book can have multiple pages, and each page can have multiple slots. Exampl
 
 [Containers](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-Containers-Table) - Containers that can hold this book
 
-BookPages - Pages in books.
+[BookPages](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-BooksPages-Table) - Pages in books.
