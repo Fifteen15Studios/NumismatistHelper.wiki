@@ -22,4 +22,4 @@ Containers can hold collection items like coins, bills (banknotes), sets, books,
 
 [Bills](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-Bills-Table) - Bills (banknotes) that can be in this container.
 
-Books - Books that can be in this container.
+[Books](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-Books-Table) - Books that can be in this container.
