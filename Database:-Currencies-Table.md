@@ -24,4 +24,4 @@ Holds a list of currencies that have been used over time.
 
 [Coins](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-Coins-Table) - A coin is of a currency. Linked by `Abbreviation`
 
-Bills - A bill is of a currency. Linked by `Abbreviation`
+[Bills](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-Bills-Table) - A bill is of a currency. Linked by `Abbreviation`
