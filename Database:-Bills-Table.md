@@ -54,6 +54,6 @@ Holds a list of banknotes in the collection.
 
 [Currencies](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-Currencies-Table) - The currency of this banknote.
 
-Sets - The set that this banknote is a part of (if any).
+[Sets](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-Sets-Table) - The set that this banknote is a part of (if any).
 
-Containers - The container which holds this coin (if any).
+[Containers](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-Containers-Table) - The container which holds this coin (if any).
