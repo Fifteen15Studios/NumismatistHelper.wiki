@@ -52,8 +52,8 @@ Holds a list of coins in the collection.
 
 [Currencies](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-Currencies-Table) - The currency of this coin.
 
-Sets - The set that this coin is a part of (if any).
+[Sets](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-Sets-Table) - The set that this coin is a part of (if any).
 
-PageSlots - The slot that this coin is in, which is inside of a book (if any).
+[PageSlots](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-PageSlots-Table) - The slot that this coin is in, which is inside of a book (if any).
 
-Containers - The container which holds this coin (if any).
+[Containers](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-Containers-Table) - The container which holds this coin (if any).
