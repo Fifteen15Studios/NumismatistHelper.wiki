@@ -15,6 +15,6 @@ Holds a list of pages in books.
 
 # Related Tables
 
-Books - Books that this page can be in.
+[Books](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-Books-Table) - Books that this page can be in.
 
-PageSlots - Slots that can be in this book.
+[PageSlots](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-PageSlots-Table) - Slots that can be in this book.
