@@ -32,4 +32,4 @@ Holds a list of sets in the collection. Sets can hold coins, bills (banknotes), 
 
 [Bills](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-Bills-Table) - Bills (banknotes) that can be in this set.
 
-Containers - Containers that can hold this set.
+[Containers](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-Containers-Table) - Containers that can hold this set.
