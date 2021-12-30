@@ -20,6 +20,6 @@ Links a country to a currency. Used to create a list of currencies which were us
 
 # Related Tables
 
-[pCountries](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-Countries-Table) - Which country was using the currency
+[Countries](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-Countries-Table) - Which country was using the currency
 
 [Currencies](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-Currencies-Table) - Which currency was in use
