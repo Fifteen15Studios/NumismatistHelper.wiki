@@ -48,9 +48,9 @@ Holds a list of coins in the collection.
 
 # Related Tables
 
-Countries - The country which this coin is from.
+[Countries](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-Countries-Table) - The country which this coin is from.
 
-Currencies - The currency of this coin.
+[Currencies](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-Currencies-Table) - The currency of this coin.
 
 Sets - The set that this coin is a part of (if any).
 
