@@ -14,7 +14,8 @@ Holds a list of countries which a coin, bill, or set could be from.
 
 # Related Tables
 
-CountryCurrencies - Connects this country to the currencies it has used.
+[CountryCurrencies](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-CountryCurrencies-Table) - Connects this country to the currencies it has used.
 
-Coins - A coin is from a country. Linked by `Name`
-Bills - A bill is from a country. Linked by `Name`
+[Coins](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-Coins-Table) - A coin is from a country. Linked by `Name`
+
+[Bills](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-Bills-Table) - A bill is from a country. Linked by `Name`
