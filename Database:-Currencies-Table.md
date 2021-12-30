@@ -21,5 +21,7 @@ Holds a list of currencies that have been used over time.
 # Related Tables
 
 CountryCurrencies - Connects each country to the currencies it has used.
+
 Coins - A coin is of a currency. Linked by `Abbreviation`
+
 Bills - A bill is of a currency. Linked by `Abbreviation`
