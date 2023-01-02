@@ -28,9 +28,9 @@ Holds a list of banknotes in the collection.
 * `PurchasePrice` - Decimal(20,2)
 * `PurchasedFrom` - varchar(100),
 * `Sold` - boolean (DEFUALT FALSE),
-* `SellPrice` Decimal(20,2),
-* `SoldTo` varchar(100),
-* `SoldDate` Date
+* `SellPrice` - Decimal(20,2),
+* `SoldTo` - varchar(100),
+* `SoldDate` - Date
 
 # Field Descriptions
 
