@@ -16,9 +16,9 @@ Each book can have multiple pages, and each page can have multiple slots. Exampl
 * `PurchasePrice` - Decimal(20,2)
 * `PurchasedFrom` - varchar(100),
 * `Sold` - boolean (DEFUALT FALSE),
-* `SellPrice` Decimal(20,2),
-* `SoldTo` varchar(100),
-* `SoldDate` Date
+* `SellPrice` - Decimal(20,2),
+* `SoldTo` - varchar(100),
+* `SoldDate` - Date
 
 # Field Descriptions
 
