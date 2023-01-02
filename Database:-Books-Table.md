@@ -12,6 +12,13 @@ Each book can have multiple pages, and each page can have multiple slots. Exampl
 * `StartYear` - Int(10) (UNSIGNED) (NOT NULL)
 * `EndYear` - Int(10) (UNSIGNED) (NOT NULL)
 * `ContainerID` - BigInt(20) (UNSIGNED) (DEFAULT NULL)
+* `PurchaseDate` - Date (DEFUALT NULL)
+* `PurchasePrice` - Decimal(20,2)
+* `PurchasedFrom` - varchar(100),
+* `Sold` - boolean (DEFUALT FALSE),
+* `SellPrice` Decimal(20,2),
+* `SoldTo` varchar(100),
+* `SoldDate` Date
 
 # Field Descriptions
 
@@ -21,6 +28,13 @@ Each book can have multiple pages, and each page can have multiple slots. Exampl
 * `StartYear` - First year in the book
 * `EndYear` - Last year in the book
 * `ContainerID` - Unique identifier of the container that holds this book. Null if this book is not in a container.
+* `PurchaseDate` - Date that you purchased this item. Null if unknown or not purchased.
+* `PurchasePrice` - Price paid when purchased. Null if unknown or not purchased.
+* `PurchasedFrom` - Who the item was purchased from. Null if unknown or not purchased.
+* `Sold` - True if this item has been sold, otherwise false.
+* `SellPrice` - Amount received when sol. Null if unknown or not sold.
+* `SoldTo` - Who the item was sold to. Null if unknown or not sold.
+* `SoldDate` - Date that you sold this item. Null if unknown or not sold.
 
 # Related Tables
 
