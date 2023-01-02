@@ -24,13 +24,13 @@ Holds a list of banknotes in the collection.
 * `Note` - VarChar(1024) (DEFAULT NULL)
 * `ContainerID` - BitInt(20) (UNSIGNED) (DEFAULT NULL)
 * `SetID` - BitInt(20) (UNSIGNED) (DEFAULT NULL)
-* `PurchaseDate` - Date
-* `PurchasePrice` - Decimal(20,2)
-* `PurchasedFrom` - varchar(100),
-* `Sold` - boolean (DEFUALT FALSE),
-* `SellPrice` - Decimal(20,2),
-* `SoldTo` - varchar(100),
-* `SoldDate` - Date
+* `PurchaseDate` - Date (DEFUALT NULL)
+* `PurchasePrice` - Decimal(20,2) (DEFAULT NULL)
+* `PurchasedFrom` - varchar(100) (DEFAULT NULL)
+* `Sold` - boolean (DEFUALT FALSE) (DEFAULT false)
+* `SellPrice` - Decimal(20,2) (DEFAULT NULL)
+* `SoldTo` - varchar(100) (DEFAULT NULL)
+* `SoldDate` - Date (DEFAULT NULL)
 
 # Field Descriptions
 
