@@ -13,12 +13,12 @@ Each book can have multiple pages, and each page can have multiple slots. Exampl
 * `EndYear` - Int(10) (UNSIGNED) (NOT NULL)
 * `ContainerID` - BigInt(20) (UNSIGNED) (DEFAULT NULL)
 * `PurchaseDate` - Date (DEFUALT NULL)
-* `PurchasePrice` - Decimal(20,2)
-* `PurchasedFrom` - varchar(100),
-* `Sold` - boolean (DEFUALT FALSE),
-* `SellPrice` - Decimal(20,2),
-* `SoldTo` - varchar(100),
-* `SoldDate` - Date
+* `PurchasePrice` - Decimal(20,2) (DEFAULT NULL)
+* `PurchasedFrom` - varchar(100) (DEFAULT NULL)
+* `Sold` - boolean (DEFUALT FALSE) (DEFAULT false)
+* `SellPrice` - Decimal(20,2) (DEFAULT NULL)
+* `SoldTo` - varchar(100) (DEFAULT NULL)
+* `SoldDate` - Date (DEFAULT NULL)
 
 # Field Descriptions
 
