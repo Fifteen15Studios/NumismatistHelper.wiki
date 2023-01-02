@@ -24,6 +24,13 @@ Holds a list of banknotes in the collection.
 * `Note` - VarChar(1024) (DEFAULT NULL)
 * `ContainerID` - BitInt(20) (UNSIGNED) (DEFAULT NULL)
 * `SetID` - BitInt(20) (UNSIGNED) (DEFAULT NULL)
+* `PurchaseDate` - Date
+* `PurchasePrice` - Decimal(20,2)
+* `PurchasedFrom` - varchar(100),
+* `Sold` - boolean (DEFUALT FALSE),
+* `SellPrice` Decimal(20,2),
+* `SoldTo` varchar(100),
+* `SoldDate` Date
 
 # Field Descriptions
 
@@ -47,6 +54,13 @@ Holds a list of banknotes in the collection.
 * `Note` - A custom note about this banknote (e.g. Coin inherited from father.)
 * `ContainerID` - Unique identifier of the container that holds this banknote. Null if not in a container.
 * `SetID` - Unique identifier of the set the banknote is in. Null if the banknote is not in a set.
+* `PurchaseDate` - Date that you purchased this item. Null if unknown or not purchased.
+* `PurchasePrice` - Price paid when purchased. Null if unknown or not purchased.
+* `PurchasedFrom` - Who the item was purchased from. Null if unknown or not purchased.
+* `Sold` - True if this item has been sold, otherwise false.
+* `SellPrice` - Amount received when sol. Null if unknown or not sold.
+* `SoldTo` - Who the item was sold to. Null if unknown or not sold.
+* `SoldDate` - Date that you sold this item. Null if unknown or not sold.
 
 # Related Tables
 
