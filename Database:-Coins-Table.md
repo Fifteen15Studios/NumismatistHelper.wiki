@@ -22,6 +22,13 @@ Holds a list of coins in the collection.
 * `RevImgExt` - VarChar(10) (DEFAULT NULL)
 * `Note` - VarChar(1024) (DEFAULT NULL)
 * `ContainerID` - BigInt(20) (UNSIGNED) (DEFAULT NULL)
+* `PurchaseDate` - Date (DEFUALT NULL)
+* `PurchasePrice` - Decimal(20,2)
+* `PurchasedFrom` - varchar(100),
+* `Sold` - boolean (DEFUALT FALSE),
+* `SellPrice` Decimal(20,2),
+* `SoldTo` varchar(100),
+* `SoldDate` Date
 
 # Field Descriptions
 
@@ -45,6 +52,13 @@ Holds a list of coins in the collection.
 * `RevImgExt` - File extension of the file containing an image of the back of the coin.
 * `Note` - A custom note about this coin (e.g. Coin inherited from father.)
 * `ContainerID` - Unique identifier of the container that holds this coin. Null if not in a container.
+* `PurchaseDate` - Date that you purchased this item. Null if unknown or not purchased.
+* `PurchasePrice` - Price paid when purchased. Null if unknown or not purchased.
+* `PurchasedFrom` - Who the item was purchased from. Null if unknown or not purchased.
+* `Sold` - True if this item has been sold, otherwise false.
+* `SellPrice` - Amount received when sol. Null if unknown or not sold.
+* `SoldTo` - Who the item was sold to. Null if unknown or not sold.
+* `SoldDate` - Date that you sold this item. Null if unknown or not sold.
 
 # Related Tables
 
