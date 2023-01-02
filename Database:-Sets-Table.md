@@ -17,9 +17,9 @@ Holds a list of sets in the collection. Sets can hold coins, bills (banknotes), 
 * `PurchasePrice` - Decimal(20,2)
 * `PurchasedFrom` - varchar(100),
 * `Sold` - boolean (DEFUALT FALSE),
-* `SellPrice` Decimal(20,2),
-* `SoldTo` varchar(100),
-* `SoldDate` Date
+* `SellPrice` - Decimal(20,2),
+* `SoldTo` - varchar(100),
+* `SoldDate` - Date
 
 # Field Descriptions
 
