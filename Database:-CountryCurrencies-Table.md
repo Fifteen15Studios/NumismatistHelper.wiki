@@ -15,6 +15,7 @@ Links a country to a currency. Used to create a list of currencies which were us
 * `ID` - Unique identifier for this entry
 * `CountryName` - String value of the name of the country
 * `CurrencyAbbr` - Unique abbreviation for the currency
+  * REFERENCES: `Currencies.Abbreviation`
 * `YrStart` - Year this country started using this currency
 * `YrEnd` - Year this country stopped using this currency
 
