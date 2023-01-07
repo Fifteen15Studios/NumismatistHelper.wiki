@@ -45,13 +45,16 @@ Holds a list of coins in the collection.
 * `Error` - True if the coin has an error. Otherwise false.
 * `ErrorType` - Description of the error, if there is one. Null if there is no error.
 * `SetID` - Unique identifier of the set the coin is in. Null if the coin is not in a set. 
+  * REFERENCES: `Sets.ID`
   * NOTE: Either `SetID` or `SlotID` must be null, as a coin cannot be in both a set and a book.
 * `SlotID` - Unique identifier of the page slot that the coin is in. Null if the coin is not in a book. 
+  * REFERENCES: `PageSlots.ID`
   * NOTE: Either `SetID` or `SlotID` must be null, as a coin cannot be in both a set and a book.
 * `ObvImgExt` - File extension of the file containing an image of the front of the coin.
 * `RevImgExt` - File extension of the file containing an image of the back of the coin.
 * `Note` - A custom note about this coin (e.g. Coin inherited from father.)
 * `ContainerID` - Unique identifier of the container that holds this coin. Null if not in a container.
+  * REFERENCES: `Containers.ID`
 * `PurchaseDate` - Date that you purchased this item. Null if unknown or not purchased.
 * `PurchasePrice` - Price paid when purchased. Null if unknown or not purchased.
 * `PurchasedFrom` - Who the item was purchased from. Null if unknown or not purchased.
