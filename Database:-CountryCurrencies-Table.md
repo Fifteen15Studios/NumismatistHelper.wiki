@@ -1,6 +1,10 @@
 # Description
 
-Links a country to a currency. Used to create a list of currencies which were used by each country, and a time period during which each currency was used by that country.
+Links a country to a currency. This is used to create a list of currencies which were used by each country, and a time period during which each currency was used by that country. 
+
+Using this table instead of explicitly linking a country and currency in their own tables allows a currency to be linked to multiple countries. For example, multiple countries use the Euro. So connecting the Euro to a specific country would create issues.
+
+It also allows a country to be assigned multiple currencies. For example, Italy used the Lira for a long time, but then switched to the Euro. If Italy was connected to a single currency, you would only be able to enter one of these currencies.
 
 # Fields
 
