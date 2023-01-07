@@ -20,7 +20,7 @@ Holds a list of currencies that have been used over time.
 
 # Related Tables
 
-[CountryCurrencies](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-CountryCurrencies-Table) - Connects each country to the currencies it has used.
+[CountryCurrencies](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-CountryCurrencies-Table) - Connects each country to the currencies it has used. Linked by `Abbreviation`
 
 [Coins](https://github.com/Fifteen15Studios/NumismatistHelper/wiki/Database:-Coins-Table) - A coin is of a currency. Linked by `Abbreviation`
 
