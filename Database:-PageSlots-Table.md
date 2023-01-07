@@ -2,6 +2,8 @@
 
 Holds a list of slots that are in page, which are in books. Slots hold coins, and can have up to 3 lines of text associated to the slot.
 
+NOTE: This is still in development and may change
+
 # Fields
 
 * `ID` - BigInt(20) (UNSIGNED) (PRIMARY KEY)
@@ -17,6 +19,7 @@ Holds a list of slots that are in page, which are in books. Slots hold coins, an
 
 * `ID` - Unique identifier for this slot.
 * `PageID` - Unique identifier for the page which this slot is in.
+  * REFERENCES: `PageSlots.ID`
 * `RowNum` - Which row the slot is in on the page.
 * `ColNum` - Which column the slot is in on the page.
 * `Denomination` - The face value of that coin that fits in this slot.
