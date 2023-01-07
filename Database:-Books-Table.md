@@ -4,6 +4,8 @@ Holds a list of books, or folders, that hold coins.
 
 Each book can have multiple pages, and each page can have multiple slots. Examples of these are the Whitman books.
 
+**NOTE: This is still in development and may change**
+
 # Fields
 
 * `ID` - BigInt(20) (UNSIGNED) (PRIMARY KEY)
