@@ -11,6 +11,7 @@ Holds a list of pages in books.
 
 * `ID` - Unique identifier for this page
 * `BookID` - Unique ID of the book that this page is in
+  * REFERENCES: `Books.ID`
 * `PageNum` - What page number it is in the book (e.g. 1 for the first page of a book)
 
 # Related Tables
