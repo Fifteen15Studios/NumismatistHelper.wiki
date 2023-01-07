@@ -2,6 +2,8 @@
 
 Holds a list of pages in books.
 
+**NOTE: This is still in development and may change**
+
 # Fields
 * `ID` - BigInt(20) (UNSIGNED) (PRIMARY KEY)
 * `BookID` - BigInt(20) (UNSIGNED) (NOT NULL)
