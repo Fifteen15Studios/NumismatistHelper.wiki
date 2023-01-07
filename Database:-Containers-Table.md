@@ -15,6 +15,7 @@ Containers can hold collection items like coins, bills (banknotes), sets, books,
 * `ID` - Unique identifier for this container
 * `Name` - String value of the name of the container
 * `ParentID` - Unique ID of the container that holds this container. Null if this container is not inside of another container.
+  * REFERENCES: `Containers.ID`
 
 # Related Tables
 
