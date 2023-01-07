@@ -53,7 +53,9 @@ Holds a list of banknotes in the collection.
 * `RevImgExt` - File extension of the file containing an image of the back of the banknote.
 * `Note` - A custom note about this banknote (e.g. Coin inherited from father.)
 * `ContainerID` - Unique identifier of the container that holds this banknote. Null if not in a container.
+  * REFERENCES: `Containers.ID`
 * `SetID` - Unique identifier of the set the banknote is in. Null if the banknote is not in a set.
+  * REFERENCES: `Sets.ID`
 * `PurchaseDate` - Date that you purchased this item. Null if unknown or not purchased.
 * `PurchasePrice` - Price paid when purchased. Null if unknown or not purchased.
 * `PurchasedFrom` - Who the item was purchased from. Null if unknown or not purchased.
