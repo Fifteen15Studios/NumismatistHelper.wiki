@@ -31,7 +31,9 @@ Holds a list of sets in the collection. Sets can hold coins, bills (banknotes), 
 * `RevImgExt` - File extension of the file containing an image of the back of the set.
 * `Note` - A custom note about this set(e.g. Inherited from father.)
 * `ContainerID` - Unique identifier of the container that holds this set. Null if not in a container.
+  * REFERENCES: Containers.ID
 * `ParentID` - Unique ID of the set that holds this set. Null if this set is not inside of another set.
+  * REFERENCES: Sets.ID
 * `PurchaseDate` - Date that you purchased this item. Null if unknown or not purchased.
 * `PurchasePrice` - Price paid when purchased. Null if unknown or not purchased.
 * `PurchasedFrom` - Who the item was purchased from. Null if unknown or not purchased.
