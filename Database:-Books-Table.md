@@ -28,6 +28,7 @@ Each book can have multiple pages, and each page can have multiple slots. Exampl
 * `StartYear` - First year in the book
 * `EndYear` - Last year in the book
 * `ContainerID` - Unique identifier of the container that holds this book. Null if this book is not in a container.
+  * REFERENCES: `Containers.ID`
 * `PurchaseDate` - Date that you purchased this item. Null if unknown or not purchased.
 * `PurchasePrice` - Price paid when purchased. Null if unknown or not purchased.
 * `PurchasedFrom` - Who the item was purchased from. Null if unknown or not purchased.
